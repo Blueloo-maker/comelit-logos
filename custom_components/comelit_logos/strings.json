@@ -1,0 +1,23 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "One-time Comelit account check",
+        "description": "This unofficial test signs in directly at api.comelitgroup.com and reads device capabilities. Only a filtered report is saved, not the email, password or token. It cannot open doors or start video. The report is a snapshot, not live monitoring.",
+        "data": {
+          "email": "Comelit app email address",
+          "password": "Comelit app password"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Comelit rejected authentication or authorization.",
+      "cannot_connect": "Could not connect to Comelit.",
+      "invalid_response": "Unexpected cloud response format."
+    },
+    "abort": {
+      "already_configured": "Remove the existing test entry to run the check again.",
+      "already_in_progress": "The test is already being configured."
+    }
+  }
+}
