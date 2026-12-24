@@ -1,0 +1,23 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Comelit-Konto einmalig prüfen",
+        "description": "Dieser inoffizielle Test meldet sich direkt bei api.comelitgroup.com an und liest die Gerätefähigkeiten ab. Er speichert nur ein anonymisiertes Ergebnis, keine E-Mail-Adresse, kein Passwort und keinen Token. Er öffnet keine Tür und startet keine Kamera. Die Daten sind eine Momentaufnahme, keine Live-Überwachung.",
+        "data": {
+          "email": "E-Mail-Adresse der Comelit-App",
+          "password": "Passwort der Comelit-App"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Comelit hat die Anmeldung oder Autorisierung abgelehnt.",
+      "cannot_connect": "Die Verbindung zur Comelit-Cloud ist fehlgeschlagen.",
+      "invalid_response": "Die Cloud-Antwort entspricht nicht dem erwarteten Format."
+    },
+    "abort": {
+      "already_configured": "Der Test ist bereits eingerichtet. Entferne den Testeintrag, um ihn erneut auszuführen.",
+      "already_in_progress": "Der Test wird bereits eingerichtet."
+    }
+  }
+}
